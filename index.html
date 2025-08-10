@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PocketOption Landing</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: white;
+      line-height: 1.6;
+      overflow-x: hidden;
+      background-color: #0b0e11;
+    }
+    #candles-bg {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+    }
+    header {
+      text-align: center;
+      padding: 60px 20px 40px;
+      background: rgba(0,0,0,0.5);
+      border-bottom: 2px solid rgba(255,255,255,0.1);
+    }
+    header img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      border: 3px solid white;
+      margin-bottom: 15px;
+    }
+    header h1, header p, .btn {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeUp 1s ease forwards;
+    }
+    header h1 { font-size: 2.5rem; animation-delay: 0.2s; }
+    header p { font-size: 1.2rem; margin-bottom: 20px; color: #ccc; animation-delay: 0.4s; }
+    .btn {
+      display: inline-block;
+      background: #00c853;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 5px;
+      transition: transform 0.3s, background 0.3s;
+      animation-delay: 0.6s;
+    }
+    .btn:hover { background: #00a243; transform: scale(1.05); }
+    section {
+      padding: 50px 20px;
+      max-width: 900px;
+      margin: auto;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeUp 1s ease forwards;
+      background: rgba(0,0,0,0.5);
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+    section:nth-of-type(1) { animation-delay: 0.8s; }
+    section:nth-of-type(2) { animation-delay: 1.0s; }
+    section:nth-of-type(3) { animation-delay: 1.2s; }
+    section:nth-of-type(4) { animation-delay: 1.4s; }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 2rem;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      text-align: center;
+    }
+    .feature {
+      background: rgba(21,26,31,0.7);
+      padding: 20px;
+      border-radius: 8px;
+      transition: transform 0.3s;
+      font-size: 1.1rem;
+    }
+    .feature:hover { transform: translateY(-5px); }
+    footer {
+      background: rgba(0,0,0,0.7);
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      color: #aaa;
+      margin-top: 30px;
+    }
+    .telegram-float {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background: #0088cc;
+      color: white;
+      border-radius: 50px;
+      padding: 15px 20px;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 4px 12px rgba(0,136,204,0.5);
+      transition: background 0.3s, transform 0.3s;
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 1rem;
+    }
+    .telegram-float:hover { background: #006699; transform: scale(1.1); }
+    .telegram-icon { width: 20px; height: 20px; fill: white; }
+    @keyframes fadeUp { to { opacity: 1; transform: translateY(0); } }
+  </style>
+</head>
+<body>
+
+<canvas id="candles-bg"></canvas>
+
+<header>
+  <img src="photo_5242239693846870994_y.jpg" alt="Telegram канал">
+  <h1>Торгуйте в один клик</h1>
+  <p>С доступом к десяткам инструментов, сигналам и мгновенным выводом средств</p>
+  <a href="https://u3.shortink.io/main?utm_campaign=782041&utm_source=affiliate&utm_medium=sr&a=oul2bVQP2re6EQ&ac=testbot&code=50START" class="btn">Начать торговлю</a>
+  <a href="https://t.me/+z58udk8xSX9lOGRk" class="btn" style="background:#0088cc;">Вступить в Telegram</a>
+</header>
+
+<section>
+  <h2>Наши преимущества</h2>
+  <div class="features">
+    <div class="feature">📈 Десятки торговых инструментов</div>
+    <div class="feature">⚡ Молниеносные сделки</div>
+    <div class="feature">💳 Мгновенный вывод средств</div>
+    <div class="feature">📱 Торговля с телефона или ПК</div>
+  </div>
+</section>
+
+<section>
+  <h2>📢 Telegram канал с сигналами</h2>
+  <p style="text-align:center; max-width:700px; margin:auto;">
+    Получайте проверенные сигналы в реальном времени и зарабатывайте вместе с командой.  
+    В канале: аналитика, обучение, поддержка и советы от профессионалов.
+  </p>
+  <div style="text-align:center; margin-top:15px;">
+    <a href="https://t.me/+z58udk8xSX9lOGRk" class="btn" style="background:#0088cc;">Перейти в Telegram</a>
+  </div>
+</section>
+
+<section>
+  <h2>Отзывы</h2>
+  <div class="features">
+    <div class="feature">"Отличные сигналы, уже 3 недели в плюсе!" – Иван</div>
+    <div class="feature">"Благодаря команде, мой доход вырос в 2 раза." – Анна</div>
+    <div class="feature">"Сделки проходят быстро, вывод без проблем." – Сергей</div>
+  </div>
+</section>
+
+<footer>
+  <p>Предупреждение о рисках: Торговля бинарными опционами связана с высоким уровнем риска и может привести к потере капитала.</p>
+  <p>© 2025 Ваш бренд</p>
+</footer>
+
+<a href="https://t.me/+z58udk8xSX9lOGRk" class="telegram-float" target="_blank">
+  <svg class="telegram-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21.5 3.5l-19 7.5 6.5 2.5 2.5 7.5 2.5-7.5 6.5-2.5z"/></svg>
+  В Telegram
+</a>
+
+<script>
+const canvas = document.getElementById('candles-bg');
+const ctx = canvas.getContext('2d');
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+class Candle {
+  constructor(x) {
+    this.x = x;
+    this.y = Math.random() * canvas.height;
+    this.height = 40 + Math.random() * 60;
+    this.green = Math.random() > 0.5;
+    this.speed = 0.5 + Math.random() * 0.5;
+  }
+  draw() {
+    ctx.fillStyle = this.green ? 'rgba(0,255,0,0.5)' : 'rgba(255,0,0,0.5)';
+    ctx.fillRect(this.x, this.y, 5, -this.height);
+  }
+  update() {
+    this.y += this.speed;
+    if (this.y - this.height > canvas.height) {
+      this.y = -this.height;
+      this.x = Math.random() * canvas.width;
+      this.green = Math.random() > 0.5;
+    }
+    this.draw();
+  }
+}
+
+let candles = [];
+for (let i = 0; i < 50; i++) {
+  candles.push(new Candle(Math.random() * canvas.width));
+}
+
+function animate() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  candles.forEach(c => c.update());
+  requestAnimationFrame(animate);
+}
+animate();
+
+window.addEventListener('resize', () => {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+});
+</script>
+
+</body>
+</html>
